@@ -1,4 +1,4 @@
-# Open in Seshboard
+# Open in Seshboard for Tinycast
 
 A [Tinycast](https://tinycast.dev) extension that starts a new Seshboard session in the current Finder folder.
 
@@ -17,7 +17,7 @@ It then opens `seshboard://new-session?cwd=<folder>`, which starts a new session
 ### From GitHub
 
 1. In Tinycast, open **Settings → Extensions → Install → Install from GitHub**.
-2. Enter `estruyf/open-seshboard`.
+2. Enter `estruyf/tinycast-open-seshboard`.
 3. Turn the extension on in **Settings → Extensions**.
 
 Tinycast installs and builds the extension for you. This needs Node.js and a package manager (pnpm, Bun, Yarn or npm).
@@ -25,8 +25,8 @@ Tinycast installs and builds the extension for you. This needs Node.js and a pac
 ### From a local folder
 
 ```sh
-git clone https://github.com/estruyf/open-seshboard.git
-cd open-seshboard
+git clone https://github.com/estruyf/tinycast-open-seshboard.git
+cd tinycast-open-seshboard
 npm install
 npm run build
 ```
